@@ -5,7 +5,7 @@ An automated web scraping pipeline built in Python to extract unstructured e-com
 
 ## 🛠️ Tech Stack
 * **Language:** Python
-* **Extraction:** BeautifulSoup (bs4), Requests
+* **Extraction:** selenium, Requests
 * **Target Domain:** Noon.com (Egypt localized site)
 * **Data Engineering:** Pandas, NumPy
 * **Output:** CSV / Relational Database format
