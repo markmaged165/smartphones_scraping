@@ -1,0 +1,12 @@
+# compiled classes
+out/
+*.class
+
+# the JDBC driver you download yourself (see the README)
+lib/*.jar
+
+# editor and OS noise
+.idea/
+*.iml
+.vscode/
+.DS_Store
